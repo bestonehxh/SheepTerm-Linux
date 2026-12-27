@@ -60,13 +60,13 @@ All Linux formats (`.AppImage`, `.deb`, `.rpm`, and portable `.tar.gz`) support 
 
 ### Requirements
 
-GTK 4 from your distribution; the Swift runtime and fonts are included in the AppImage.
+GTK 4 from your distribution, and `glib-networking` for RDP tabs; the Swift runtime and fonts are included in the AppImage.
 
 | Distribution | Package |
 |---|---|
-| Ubuntu 24.04+ / Debian 13+ | `sudo apt install libgtk-4-1` |
-| Fedora 40+ | `sudo dnf install gtk4` |
-| Arch / Manjaro | `sudo pacman -S gtk4` |
+| Ubuntu 24.04+ / Debian 13+ | `sudo apt install libgtk-4-1 glib-networking` |
+| Fedora 40+ | `sudo dnf install gtk4 glib-networking` |
+| Arch / Manjaro | `sudo pacman -S gtk4 glib-networking` |
 
 Ubuntu 24.04 LTS (x86_64) is the tested baseline; other distributions with GTK 4.14 or newer and glibc 2.39 or newer
 should work: please open an issue if yours does not.
