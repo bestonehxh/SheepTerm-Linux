@@ -1,6 +1,6 @@
 # SheepTerm for Linux
 
-A native terminal client for network engineers: **SSH and local shells** in tabs and split panes, with per-vendor
+A native terminal client: **SSH and local shells** in tabs and split panes, with per-vendor
 output highlighting, saved hosts, snippets and optional end-to-end encrypted sync through *your own* Google Drive.
 It is the Linux sibling of [SheepTerm for macOS](https://github.com/bestonehxh/SheepTerm) and
 [SheepTerm for Windows](https://github.com/bestonehxh/SheepTerm-Windows), and shares their terminal emulator, SSH client
